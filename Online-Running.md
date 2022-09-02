@@ -1,0 +1,1 @@
+Running Now On [DEEPNOTE](https://deepnote.com/workspace/mmdrza-77f6d815-cc78-47e1-8fbf-a1071285b338/project/Red-Crypto-Magic-Hunt-and-Crack-Private-Key-8569de56-de30-4a2f-99b2-f1d8960d4d19)
